@@ -129,3 +129,4 @@ const id=+a.href.match(/catalog\/(\d+)/)[1],box=li.querySelector('.pic');let n=1
 img.onload=()=>box.appendChild(img);img.onerror=()=>{n++;next()};
 img.src=`https://basket-${String(n).padStart(2,'0')}.wbbasket.ru/vol${Math.floor(id/1e5)}/part${Math.floor(id/1e3)}/${id}/images/c516x688/1.webp`;})();});
 </script>
+<!doctype html>
