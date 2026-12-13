@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Виш листы Дениса и Насти</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Unbounded:wght@500;700&display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@700&family=Nunito:wght@400;600;700&display=swap">
+<style>
+body{margin:0}[hidden]{display:none!important}
+#denis{--bg:#eef1f6;--card:#fff;--fg:#131a2a;--muted:#5a6479;--line:#d8dde8;--accent:#ffb52e;--ink:#1c1300;--disp:'Unbounded',system-ui,sans-serif;--body:'Golos Text',system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) #denis{--bg:#0d1220;--card:#161d30;--fg:#eef1f8;--muted:#9aa5bd;--line:#29324a;color-scheme:dark}
+}
+:root[data-theme="dark"] #denis{--bg:#0d1220;--card:#161d30;--fg:#eef1f8;--muted:#9aa5bd;--line:#29324a;color-scheme:dark}
+#denis *{box-sizing:border-box}
+#denis{background:var(--bg);color:var(--fg);font:16px/1.5 var(--body)}
+#denis main{max-width:980px;margin:0 auto;padding-block:28px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+#denis header{position:relative;overflow:hidden;background:#111829;color:#fff;border-radius:24px;padding:clamp(24px,6vw,56px)}
+#denis header::after{content:"";position:absolute;inset:0;background:conic-gradient(from 232deg at 100% 30%,transparent 0,rgba(255,200,90,.42) 18deg,transparent 40deg);pointer-events:none}
+#denis h1{margin:0;font:700 clamp(36px,10vw,76px)/1.05 var(--disp);letter-spacing:-.02em}
+#denis header p{margin:14px 0 0;max-width:34ch;color:#c3cbe0}
+#denis nav{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+#denis button{font:500 14px var(--body);color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:99px;padding:8px 14px;cursor:pointer}
+#denis button i{font-style:normal;opacity:.55;margin-left:4px}
+#denis button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--ink)}
+#denis ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+#denis .card{display:flex;flex-direction:column;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;min-width:0}
+#denis .feature{grid-column:1/-1;border:2px solid var(--accent)}
+#denis .top{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:13px}
+#denis .num{font:500 13px var(--disp);color:var(--fg)}
+#denis h2{margin:6px 0 0;font:500 18px/1.3 var(--disp);overflow-wrap:anywhere}
+#denis .feature h2{font-size:clamp(22px,5vw,34px)}
+#denis .card p{margin:0;color:var(--muted)}
+#denis .bottom{margin-top:auto;padding-top:10px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+#denis .price{font:700 22px var(--disp);font-variant-numeric:tabular-nums}
+#denis .go{text-decoration:none;font-weight:600;font-size:14px;color:var(--fg);border:1px solid var(--line);border-radius:10px;padding:9px 14px}
+#denis .go:hover{background:var(--accent);border-color:var(--accent);color:var(--ink)}
+#denis .free{font-size:14px;color:var(--muted);padding:10px 0}
+#denis a:focus-visible,#denis button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+#denis .pic{position:relative;height:190px;border-radius:12px;overflow:hidden;display:grid;place-items:center;background:color-mix(in srgb,var(--accent) 14%,var(--card));color:var(--fg)}
+#denis .pic svg{width:96px;height:96px}
+#denis .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff}
+#nastya{--bg:#fbeef2;--card:#fff;--fg:#3a1f33;--muted:#80627a;--line:#f0d3de;--accent:#a8245f;--on:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) #nastya{--bg:#1d111b;--card:#2b1b28;--fg:#f8e9f1;--muted:#c3a3b9;--line:#48303f;--accent:#f48ab8;--on:#2b0a1a;color-scheme:dark}
+}
+:root[data-theme="dark"] #nastya{--bg:#1d111b;--card:#2b1b28;--fg:#f8e9f1;--muted:#c3a3b9;--line:#48303f;--accent:#f48ab8;--on:#2b0a1a;color-scheme:dark}
+#nastya *{box-sizing:border-box}
+#nastya{background:var(--bg);color:var(--fg);font:16px/1.5 Nunito,system-ui,sans-serif}
+#nastya main{max-width:760px;margin:0 auto;padding-block:40px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+#nastya header{text-align:center;margin-bottom:28px}
+#nastya h1,#nastya h2{font-family:Comfortaa,system-ui,sans-serif}
+#nastya h1{margin:0;font-size:clamp(32px,9vw,58px);line-height:1.15;color:var(--accent);text-wrap:balance}
+#nastya header p{margin:8px 0 0;color:var(--muted)}
+#nastya ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+#nastya li{display:flex;flex-direction:column;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;min-width:0}
+#nastya h2{margin:0;font-size:20px}
+#nastya li p{margin:0;color:var(--muted)}
+#nastya .b{margin-top:auto;padding-top:12px;display:grid;gap:8px}
+#nastya a,#nastya button{font:700 14px Nunito,system-ui,sans-serif;text-align:center;border-radius:99px;padding:10px 14px;cursor:pointer}
+#nastya a{background:var(--accent);color:var(--on);text-decoration:none}
+#nastya button{background:transparent;color:var(--muted);border:1px dashed var(--line);user-select:text}
+#nastya a:focus-visible,#nastya button:focus-visible{outline:3px solid var(--fg);outline-offset:2px}
+#nastya .pic{position:relative;height:190px;border-radius:12px;overflow:hidden;display:grid;place-items:center;background:color-mix(in srgb,var(--accent) 14%,var(--card));color:var(--fg)}
+#nastya .pic svg{width:96px;height:96px}
+#nastya .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff}
+
+#denis,#nastya{min-height:100vh}
+#sw{position:fixed;opacity:0;pointer-events:none;bottom:0;left:0}
+.switch{position:fixed;z-index:20;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);white-space:nowrap;padding:12px 28px;border:1px solid rgba(0,0,0,.12);border-radius:99px;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);color:#1a1a1a;font:500 15px system-ui,sans-serif;cursor:pointer;user-select:none;-webkit-user-select:none}
+.switch .b,#sw:checked~.switch .a,#sw:checked~#denis{display:none}
+#sw:checked~.switch .b{display:inline}
+#nastya{display:none}#sw:checked~#nastya{display:block}
+#sw:focus-visible~.switch{outline:2px solid #888;outline-offset:3px}
+#denis main,#nastya main{padding-bottom:130px}
+</style>
+<input type="checkbox" id="sw" aria-label="Переключить список">
+<div id="denis"><main><header><h1>Виш лист Дениса</h1><p>Двенадцать идей для подарка. Выбирайте любую.</p></header>
+<nav aria-label="Категории"><button type="button" data-f="all" aria-pressed="true">Всё <i>12</i></button><button type="button" data-f="car" aria-pressed="false">Для машины <i>8</i></button><button type="button" data-f="tech" aria-pressed="false">Техника <i>1</i></button><button type="button" data-f="wear" aria-pressed="false">Одежда и сумки <i>2</i></button><button type="button" data-f="other" aria-pressed="false">Другое <i>1</i></button></nav>
+<ul>
+<li class="card feature" data-cat="tech"><div class="pic"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="19" y="6" width="26" height="52" rx="6"/><path d="M28 12h8M28 52h8"/></svg></div><div class="top"><span class="num">01</span><span class="tag">Техника</span></div>
+<h2>iPhone 17 Pro Max</h2><p>256 ГБ</p><div class="bottom"><span class="price">87 990 ₽</span><a class="go" href="https://айфон35.рф/?p=iphone-17-pro-max-aa1e2f" target="_blank" rel="noopener">Открыть на айфон35.рф <span aria-hidden="true">↗</span></a></div></li>
+<li class="card" data-cat="car"><div class="pic"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M36 14c-30 2-30 34 0 36 6-8 6-28 0-36z"/><path d="M45 21l13-4M46 32h13M45 43l13 4"/></svg></div><div class="top"><span class="num">02</span><span class="tag">Для машины</span></div>
+<h2>Новые фары</h2><p>Opel Astra GTC 04–08, чёрные, комплект</p><div class="bottom"><a class="go" href="https://www.avito.ru/novosibirsk/zapchasti_i_aksessuary/fary_opel_astra_gtc_04-08_chernye_komplekt_7467116722" target="_blank" rel="noopener">Открыть на Avito <span aria-hidden="true">↗</span></a></div></li>
+<li class="card" data-cat="car"><div class="pic"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="32" r="22"/><circle cx="32" cy="32" r="12"/><path d="M27 27c2-2 5-3 7-2"/></svg></div><div class="top"><span class="num">03</span><span class="tag">Для машины</span></div>
+<h2>Bi-LED линзы AoZoom A13</h2><p>В фары Opel Astra H GTC 2004–2011</p><div class="bottom"><a class="go" href="https://www.wildberries.ru/catalog/506933664/detail.aspx?size=703374698" target="_blank" rel="noopener">Открыть на Wildberries <span aria-hidden="true">↗</span></a></div></li>
+<li class="card" data-cat="car"><div class="pic"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="16" width="50" height="32" rx="5"/><rect x="14" y="22" width="26" height="13" rx="2"/><circle cx="49" cy="29" r="4"/><path d="M15 42h24"/></svg></div><div class="top"><span class="num">04</span><span class="tag">Для машины</span></div>
+<h2>Магнитола AurA STORM-846DSP</h2><p>Процессорная, 2DIN</p><div class="bottom"><a class="go" href="https://www.wildberries.ru/catalog/850832952/detail.aspx?size=1279555733" target="_blank" rel="noopener">Открыть на Wildberries <span aria-hidden="true">↗</span></a></div></li>
+<li class="card" data-cat="car"><div class="pic"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="14" y="6" width="36" height="52" rx="6"/><circle cx="32" cy="39" r="11"/><circle cx="32" cy="39" r="3"/><circle cx="32" cy="17" r="4"/></svg></div><div class="top"><span class="num">05</span><span class="tag">Для машины</span></div>
+<h2>Динамики в машину</h2><p>Pride, под Opel Astra H GTC 2008</p><div class="bottom"><span class="free">Без ссылки, на ваш выбор</span></div></li>
+<li class="card" data-cat="wear"><div class="pic"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 8h16v24l10 10c8 8-3 20-11 12L22 39z"/><path d="M22 16h16"/></svg></div><div class="top"><span class="num">06</span><span class="tag">Одежда и сумки</span></div>
+<h2>Белые носки</h2><p>Большой набор</p><div class="bottom"><span class="free">Без ссылки, на ваш выбор</span></div></li>
+<li class="card" data-cat="car"><div class="pic"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="18" y="26" width="24" height="32" rx="6"/><path d="M24 26v-8h12v8M24 18v-8h18M48 8l6-3M49 14h7M48 20l6 3"/></svg></div><div class="top"><span class="num">07</span><span class="tag">Для машины</span></div>
+<h2>Антизапотеватель стёкол</h2><p>SEVEN FOGES, 100 мл</p><div class="bottom"><a class="go" href="https://www.wildberries.ru/catalog/566079265/detail.aspx?size=776432181" target="_blank" rel="noopener">Открыть на Wildberries <span aria-hidden="true">↗</span></a></div></li>
+<li class="card" data-cat="car"><div class="pic"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 7v50M10 19.500l44 25M10 44.500l44-25M26 11l6 6 6-6M26 53l6-6 6 6"/></svg></div><div class="top"><span class="num">08</span><span class="tag">Для машины</span></div>
+<h2>Антилёд для стёкол и зеркал</h2><p>SEVEN ICEOF, 50 мл</p><div class="bottom"><a class="go" href="https://www.wildberries.ru/catalog/564367846/detail.aspx?size=774403078" target="_blank" rel="noopener">Открыть на Wildberries <span aria-hidden="true">↗</span></a></div></li>
+<li class="card" data-cat="car"><div class="pic"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 7C22 22 15 30 15 40a17 17 0 0034 0c0-10-7-18-17-33z"/><path d="M24 41c0 5 3 8 7 9"/></svg></div><div class="top"><span class="num">09</span><span class="tag">Для машины</span></div>
+<h2>Восстановитель уплотнителей</h2><p>SEVEN RUBBER KEEPER, для резинок</p><div class="bottom"><a class="go" href="https://www.wildberries.ru/catalog/165654719/detail.aspx?size=275806414" target="_blank" rel="noopener">Открыть на Wildberries <span aria-hidden="true">↗</span></a></div></li>
+<li class="card" data-cat="other"><div class="pic"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="18" width="52" height="30" rx="4"/><circle cx="32" cy="33" r="8"/><path d="M14 26v0M50 40v0"/></svg></div><div class="top"><span class="num">10</span><span class="tag">Другое</span></div>
+<h2>Денежки</h2><p>Всегда кстати</p><div class="bottom"><span class="free">Без ссылки, на ваш выбор</span></div></li>
+<li class="card" data-cat="wear"><div class="pic"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="12" y="28" width="40" height="28" rx="8"/><path d="M16 30C18 2 46 2 48 30M12 39h40"/></svg></div><div class="top"><span class="num">11</span><span class="tag">Одежда и сумки</span></div>
+<h2>Мессенджер Stussy</h2><p>ZHABKA, сумка кросс-боди через плечо, sk8</p><div class="bottom"><a class="go" href="https://www.wildberries.ru/catalog/813412121/detail.aspx?size=1217635124" target="_blank" rel="noopener">Открыть на Wildberries <span aria-hidden="true">↗</span></a></div></li>
+<li class="card" data-cat="car"><div class="pic"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 30c0-8 6-10 14-10h26c8 0 10 10 2 12H8z"/><path d="M20 32l4 24h16l4-24"/></svg></div><div class="top"><span class="num">12</span><span class="tag">Для машины</span></div>
+<h2>Подлокотник</h2><p>Opel Astra H GTC 2004–2011</p><div class="bottom"><a class="go" href="https://www.wildberries.ru/catalog/1987950290/detail.aspx?size=3497572112" target="_blank" rel="noopener">Открыть на Wildberries <span aria-hidden="true">↗</span></a></div></li>
+</ul></main></div>
+<div id="nastya"><main><header><h1>Виш лист Насти</h1></header><ul><li><div class="pic"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 8C6 8 0 52 28 56c10 1 4-10 12-12s18 2 18-12C58 18 46 8 32 8z"/><circle cx="20" cy="28" r="3"/><circle cx="32" cy="20" r="3"/><circle cx="45" cy="27" r="3"/><circle cx="21" cy="42" r="3"/></svg></div><h2>Картина по номерам</h2><div class="b"><button type="button" data-a="518646847" aria-label="Скопировать артикул 518646847">Арт. 518646847 · копировать</button>
+<a href="https://www.wildberries.ru/catalog/518646847/detail.aspx" target="_blank" rel="noopener">Открыть на Wildberries ↗</a></div></li><li><div class="pic"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="18" y="26" width="24" height="32" rx="6"/><path d="M24 26v-8h12v8M24 18v-8h18M48 8l6-3M49 14h7M48 20l6 3"/></svg></div><h2>Мист</h2><div class="b"><button type="button" data-a="1433669319" aria-label="Скопировать артикул 1433669319">Арт. 1433669319 · копировать</button>
+<a href="https://www.wildberries.ru/catalog/1433669319/detail.aspx" target="_blank" rel="noopener">Открыть на Wildberries ↗</a></div></li><li><div class="pic"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 30L32 9l24 21M13 27v29h38V27"/><path d="M20 56V42h14v14M39 36h7v8h-7z"/></svg></div><h2>Румбокс</h2><p>Миниатюрная комната своими руками</p><div class="b"><button type="button" data-a="377035212" aria-label="Скопировать артикул 377035212">Арт. 377035212 · копировать</button>
+<a href="https://www.wildberries.ru/catalog/377035212/detail.aspx" target="_blank" rel="noopener">Открыть на Wildberries ↗</a></div></li><li><div class="pic"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="22" width="50" height="26" rx="7"/><circle cx="40" cy="35" r="8"/><path d="M15 31h9M15 39h9M16 48v6M48 48v6"/></svg></div><h2>Проектор</h2><div class="b"><button type="button" data-a="1585703749" aria-label="Скопировать артикул 1585703749">Арт. 1585703749 · копировать</button>
+<a href="https://www.wildberries.ru/catalog/1585703749/detail.aspx" target="_blank" rel="noopener">Открыть на Wildberries ↗</a></div></li><li><div class="pic"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="14" y="28" width="36" height="30" rx="9"/><path d="M26 28v-8h12v8M23 8h18v12H23z"/></svg></div><h2>Духи</h2><div class="b"><button type="button" data-a="327460205" aria-label="Скопировать артикул 327460205">Арт. 327460205 · копировать</button>
+<a href="https://www.wildberries.ru/catalog/327460205/detail.aspx" target="_blank" rel="noopener">Открыть на Wildberries ↗</a></div></li><li><div class="pic"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 8L8 18l6 12 6-3v29h24V27l6 3 6-12L42 8l-10 9z"/><path d="M32 17v39"/><path d="M37 30v0M37 40v0"/></svg></div><h2>Пижама</h2><p>Размер 44</p><div class="b"><button type="button" data-a="205147674" aria-label="Скопировать артикул 205147674">Арт. 205147674 · копировать</button>
+<a href="https://www.wildberries.ru/catalog/205147674/detail.aspx" target="_blank" rel="noopener">Открыть на Wildberries ↗</a></div></li></ul></main></div>
+<label class="switch" for="sw"><span class="a">Лист Насти →</span><span class="b">← Лист Дениса</span></label>
+<script>
+document.querySelector('nav').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;
+document.querySelectorAll('nav button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+document.querySelectorAll('.card').forEach(c=>c.hidden=b.dataset.f!=='all'&&c.dataset.cat!==b.dataset.f);});
+</script>
+<script>
+document.querySelector('#nastya ul').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const a=b.dataset.a;
+const sel=()=>{const r=document.createRange();r.selectNodeContents(b);const s=getSelection();s.removeAllRanges();s.addRange(r)};
+(navigator.clipboard?navigator.clipboard.writeText(a):Promise.reject()).then(()=>{b.textContent='Скопировано';setTimeout(()=>b.textContent='Арт. '+a+' · копировать',1500)}).catch(sel);});
+</script>
+<script>
+if(location.hash==='#nastya')document.getElementById('sw').checked=true;
+document.getElementById('sw').addEventListener('change',()=>scrollTo(0,0));
+</script>
+<script>
+document.querySelectorAll('li').forEach(li=>{const a=li.querySelector('a[href*="wildberries.ru/catalog/"]');if(!a)return;
+const id=+a.href.match(/catalog\/(\d+)/)[1],box=li.querySelector('.pic');let n=1;
+(function next(){if(n>45)return;const img=new Image();img.alt='';img.referrerPolicy='no-referrer';
+img.onload=()=>box.appendChild(img);img.onerror=()=>{n++;next()};
+img.src=`https://basket-${String(n).padStart(2,'0')}.wbbasket.ru/vol${Math.floor(id/1e5)}/part${Math.floor(id/1e3)}/${id}/images/c516x688/1.webp`;})();});
+</script>
